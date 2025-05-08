@@ -1,4 +1,5 @@
 javaでかくなら
+```java
 package com.selenium.test.demo;
 
 import org.junit.jupiter.api.AfterEach;
@@ -46,3 +47,4 @@ class DemoApplicationTests {
     }
 
 }
+```
